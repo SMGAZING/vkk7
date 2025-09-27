@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fruits</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
+            color: #00ffff; /* Cyan glow */
+            font-family: 'Orbitron', sans-serif;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        body::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at center, rgba(0,255,255,0.1) 0%, transparent 70%);
+            animation: pulse 4s ease-in-out infinite alternate;
+            z-index: 1;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); opacity: 0.5; }
+            100% { transform: scale(1.2); opacity: 0.7; }
+        }
+
+        h1 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 3em;
+            text-align: center;
+            text-shadow: 0 0 10px #00ffff, 0 0 20px #00ffff, 0 0 30px #00ffff, 0 0 40px #00ffff;
+            margin-bottom: 50px;
+            animation: neonGlow 1.5s ease-in-out infinite alternate;
+            z-index: 2;
+        }
+
+        @keyframes neonGlow {
+            from {
+                text-shadow: 0 0 10px #00ffff, 0 0 20px #00ffff, 0 0 30px #00ffff, 0 0 40px #00ffff;
+            }
+            to {
+                text-shadow: 0 0 5px #00ffff, 0 0 10px #00ffff, 0 0 15px #00ffff, 0 0 20px #00ffff, 0 0 25px #00ffff, 0 0 30px #00ffff, 0 0 35px #00ffff;
+            }
+        }
+
+        div {
+            background-color: rgba(0, 255, 255, 0.1);
+            border: 2px solid #00ffff;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 15px 0;
+            width: 80%;
+            max-width: 600px;
+            box-shadow: 0 0 15px rgba(0, 255, 255, 0.5);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            z-index: 2;
+        }
+
+        div:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 0 25px rgba(0, 255, 255, 0.8);
+        }
+
+        h2 {
+            font-family: 'Share Tech Mono', monospace;
+            color: #00ffff;
+            margin: 10px 0;
+            text-shadow: 0 0 8px #00ffff;
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2em;
+            }
+            div {
+                width: 90%;
+                padding: 15px;
+            }
+            h2 {
+                font-size: 1.1em;
+            }
+        }
+
+        @media (max-width: 480px) {
+            h1 {
+                font-size: 1.5em;
+            }
+            div {
+                width: 95%;
+                padding: 10px;
+            }
+            h2 {
+                font-size: 1em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>Your Fruits</h1>
+    <div>
+        <h2>Slime</h2>
+        <h2>HP=100</h2>
+        <h2>Ability=Bounce Back Sheild Damage=60</h2>
+    </div>
+    <div>
+        <h2>Magma</h2>
+        <h2>HP=700</h2>
+        <h2>Ability=Magma grip Damage=50 per term</h2>
+    </div>
+    <div>
+        <h2>Obsover</h2>
+        <h2>HP=950</h2>
+        <h2>Ability=Absorve</h2>
+    </div>
+    <div>
+        <h2>GumStone</h2>
+        <h2>HP=1100</h2>
+        <h2>Ability=Gum Ball damage=600</h2>
+        <h2>Ability2=gum hand (use as sheild)</h2>
+    </div>
+    <div>
+        <h2>Rumble</h2>
+        <h2>HP=1300</h2>
+        <h2>Ability=Rock fists damage= 600 and 300</h2>
+    </div>
+    <div>
+        <h2>Shildros</h2>
+        <h2>HP=750</h2>
+        <h2>Ability=Shield and reflect damage=300</h2>  
+     </div>
+       <div>
+        <h2>Plot</h2>
+        <h2>HP=790</h2>
+        <h2>Ability=hammer each hit damage=250</h2>  
+     </div>
+
+</body>
+</html>
